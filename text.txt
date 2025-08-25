@@ -1,0 +1,33 @@
+ node -v
+ cd backend
+ npm init -y
+
+npm install express
+
+cd ..
+cd backend
+npm install pg dotenv
+
+node test-db.js
+
+cd ..
+npm create vite@latest
+
+cd frontend
+npm install
+npm install react-router-dom axios bootstrap
+npm run dev
+
+cd ..
+cd backend
+npm i cors
+
+node server.js
+
+npm start
+
+npm install nodemon
+
+npm install cookie-parser bcrypt jsonwebtoken multer path
+
+npm install bootstarp-icons
